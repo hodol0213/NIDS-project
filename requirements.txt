@@ -1,0 +1,11 @@
+scapy
+pandas
+scikit-learn
+joblib
+imbalanced-learn
+matplotlib
+seaborn
+pyshark
+jupyterlab
+tcpreplay
+EOF

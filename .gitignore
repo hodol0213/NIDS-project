@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+
+# Data / Models (큰 파일은 Git에 올리지 않음)
+data/
+models/
+
+# Logs
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary notebooks
+Untitled*.ipynb
+
+# Reports (선택적 - 필요시 주석 처리)
+# reports/*.csv
+# reports/*.json

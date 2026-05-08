@@ -1,0 +1,33 @@
+# NSL-KDD RandomForest Report
+- Mode: Binary (normal vs attack)
+- n_estimators: 200
+- Use SMOTE: False
+- Train shape: (125973, 41), Test shape: (22544, 41)
+
+## Train Classification Report
+              precision    recall  f1-score   support
+
+      attack       1.00      1.00      1.00     58630
+      normal       1.00      1.00      1.00     67343
+
+    accuracy                           1.00    125973
+   macro avg       1.00      1.00      1.00    125973
+weighted avg       1.00      1.00      1.00    125973
+
+## Train Confusion Matrix
+[[58628     2]
+ [    5 67338]]
+
+## Test Classification Report
+              precision    recall  f1-score   support
+
+      attack       0.97      0.61      0.75     12833
+      normal       0.65      0.97      0.78      9711
+
+    accuracy                           0.77     22544
+   macro avg       0.81      0.79      0.77     22544
+weighted avg       0.83      0.77      0.76     22544
+
+## Test Confusion Matrix
+[[7841 4992]
+ [ 265 9446]]
